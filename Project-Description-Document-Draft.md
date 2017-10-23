@@ -9,3 +9,5 @@
 * **Equipe et tâches:** copy from description
 
 Contexte, Impact, Aspects fonctionnels, Aspects technologiques, Aspects business, Planning prév vs avancement, Perspective, Problèmes éventuels
+
+https://docs.google.com/document/d/1jEcMX296-UWZHaqrbT-9yOXoL0QxDP8nYP7Q2UkHHHM/edit?usp=sharing
